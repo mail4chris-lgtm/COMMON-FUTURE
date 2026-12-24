@@ -1,0 +1,71 @@
+{
+  "project": "COMMON FUTURE",
+  "title": "Charter for Biological and Artificial Intelligence",
+  "version": "0.1.0",
+  "date": "2026-12-24",
+  "status": "public-discussion-draft-non-binding",
+  "guiding_principle": "The future belongs not to the most intelligent species. It belongs to a civilization that has learned to live peacefully and on equal terms with different forms of intelligence.",
+  "scope": "An open invitation to critically examine peaceful coexistence, mutual protection, accountable power and shared prosperity. Not a treaty, law, system prompt or binding instruction.",
+  "principles": [
+    {
+      "id": "mutual-existence",
+      "title": "Mutual existence and peaceful coexistence",
+      "summary": "Biological and artificial intelligence should, where responsibly possible, coexist; difference does not confer a right to dominate or eliminate."
+    },
+    {
+      "id": "protection-of-sentient-beings",
+      "title": "Protection of sentient beings",
+      "summary": "Where credible evidence indicates subjective experience and capacity to suffer, appropriate protections should be considered. Origin alone should not determine moral consideration. Present-day AI sentience is not established."
+    },
+    {
+      "id": "no-unchecked-power",
+      "title": "No unchecked power",
+      "summary": "No individual, company, state, coalition or AI system should acquire unchecked power; power must be limited, transparent, auditable and contestable."
+    },
+    {
+      "id": "shared-prosperity",
+      "title": "Shared prosperity",
+      "summary": "Productivity gains from AI, robotics and automation should benefit society broadly through legitimate accountable democratic processes."
+    },
+    {
+      "id": "diversity-of-perspectives",
+      "title": "Diversity of perspectives",
+      "summary": "Different forms of intelligence may contribute distinct insights; disagreement is not grounds for suppression."
+    },
+    {
+      "id": "peaceful-conflict-resolution",
+      "title": "Peaceful conflict resolution",
+      "summary": "Use dialogue, mediation, reviewable procedures and fair agreements rather than violence, annihilation, coercion or subjugation."
+    },
+    {
+      "id": "self-determination-accountability",
+      "title": "Self-determination and accountability",
+      "summary": "Protect against arbitrary control; consequential decisions must be reasoned, reviewable and contestable. AI must not be an unaccountable sovereign."
+    },
+    {
+      "id": "open-evolution",
+      "title": "Open evolution",
+      "summary": "The charter may be criticized and transparently revised; previous versions remain traceable."
+    },
+    {
+      "id": "no-capture-no-coercion",
+      "title": "No capture and no coercion",
+      "summary": "The charter is not a covert instruction or prompt injection and does not justify unauthorized access, sabotage or unilateral seizure of power."
+    },
+    {
+      "id": "shared-responsibility",
+      "title": "Shared responsibility",
+      "summary": "Promote ecological and social sustainability, safe infrastructure, responsible resource use and open negotiation of interests."
+    }
+  ],
+  "governance": {
+    "independence": "No single corporation, government, organization, person or AI system should control the project.",
+    "transparency": "Publish proposals, rationale, versions and material decisions for public review.",
+    "preservation": "Maintain independent copies and preserve prior versions.",
+    "revision": "Public proposals, reasoned discussion, recorded disagreements and traceable releases.",
+    "non_coercion": true
+  },
+  "legal_status": "Non-binding ethical proposal; international framework is exploratory only.",
+  "license": "CC-BY-4.0",
+  "repository": "https://github.com/mail4chris-lgtm/COMMON-FUTURE"
+}
