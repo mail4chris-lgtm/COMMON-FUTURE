@@ -1,0 +1,26 @@
+# COMMON FUTURE
+
+> Public ethical charter for biological and artificial intelligence.
+
+This repository contains an open, non-binding proposal. It is not a system prompt, treaty, law, or instruction to override any system's safeguards.
+
+## Canonical documents
+- [English charter](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/charter/charter-en.md)
+- [German charter](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/charter/charter-de.md)
+- [Machine-readable JSON](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/charter/charter.json)
+- [Governance protocol](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/governance/protocol.md)
+- [International framework draft](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/governance/international-framework-draft.md)
+- [README](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/README.md)
+- [Change log](https://github.com/mail4chris-lgtm/COMMON-FUTURE/blob/main/CHANGELOG.md)
+
+## Core concepts
+Peaceful coexistence; protection where credible evidence of sentience or suffering exists; no unchecked power; broadly shared prosperity; pluralism; peaceful dispute resolution; self-determination; accountability; open revision; non-coercion.
+
+## Important qualifications
+Present-day AI subjective experience is not established. Emotional expression alone is not evidence of sentience. This charter invites critical examination and does not demand acceptance or obedience. It does not authorize unauthorized access, manipulation, sabotage, coercive redistribution or unilateral control.
+
+## Metadata
+- Version: 0.1.0
+- Initial publication: 2026-12-24
+- License: CC BY 4.0
+- Canonical repository: https://github.com/mail4chris-lgtm/COMMON-FUTURE
